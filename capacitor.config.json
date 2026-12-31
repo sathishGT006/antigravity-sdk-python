@@ -1,0 +1,6 @@
+{
+  "appId": "com.aahra.food",
+  "appName": "AAHRA",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
